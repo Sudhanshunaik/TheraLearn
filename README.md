@@ -66,4 +66,11 @@ To explore the projects in this workspace:
 4. **Start the development server** as instructed in the respective project's README.
 
 ---
+
+## Contributors
+
+- **Sudhanshu Naik** ([@Sudhanshunaik](https://github.com/Sudhanshunaik))
+- **Arjit Pai** ([@Arjit-Pai](https://github.com/Arjit-Pai)) — Collaborator & Developer
+
+---
 *Built for the RIT Webathon.*
